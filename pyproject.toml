@@ -1,0 +1,12 @@
+[project]
+name = "vendor-bank-change"
+version = "0.1.0"
+description = "Verify a vendor bank change on the event, not the amount: 120 synthetic payment diversions scored against eight accounts payable controls"
+requires-python = ">=3.11"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
